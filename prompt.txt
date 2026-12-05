@@ -1,0 +1,11 @@
+Intent: one committed Bitcoin price call for the day after the crash below
+$46,000. The market facts behind it: BTC fell to about $44,500 on 5 Dec
+2026 after opening 4 Dec at $52,853, sweeping an intraday low of exactly
+$42,000 and closing near $45,500 — down roughly 15% in a day and 19% in a
+week. The call reads the $42,000 sweep as the exhaustion point: the forced
+selling that drove the crash spent itself there, so the bounce reclaims
+$46,000 by Sunday's close (6 Dec). The line stays checkable and honest by
+naming its own invalidation: a daily close below $42,000 kills the call
+and opens $38,000.
+
+The line: "Bitcoin reclaims $46,000 by Sunday's close — forced selling is exhausted into the $42,000 low; a daily close below $42,000 kills it and opens $38,000."
